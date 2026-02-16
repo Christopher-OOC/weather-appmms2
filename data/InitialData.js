@@ -5,6 +5,9 @@ const WeatherData = [
      city: 'Lagos',
      temperature: 36,
      humidity: 50,   
+     forecast: [
+           {}, {}, {}
+     ]
     },
     {
      id: 2,
